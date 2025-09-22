@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>إعادة تعيين كلمة المرور</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: linear-gradient(to right, #ff9966ad, #ff5e61c5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .reset-box {
+      background: #f5f3f373;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      width: 350px;
+      text-align: center;
+    }
+
+    .reset-box h2 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .reset-box p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .reset-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 2px solid #fc0101;
+      border-radius: 9px;
+      font-size: 14px;
+      text-align: center;
+      direction: ltr;
+    }
+
+    .reset-box button {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      cursor: pointer;
+      background: #ff0000;
+      color: #fcfff9;
+      transition: 0.3s;
+    }
+    .reset-box button:hover {
+      background: #bd5252;
+    }
+
+    .reset-box a {
+      text-decoration: none;
+      color: #b81414e7;
+      font-size: 13px;
+      display: block;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="reset-box">
+    <h2>إعادة تعيين كلمة المرور</h2>
+    <p>من فضلك أدخل بريدك الإلكتروني ورقم هاتفك لتأكيد الحساب</p>
+    <form id="resetForm">
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <input type="tel" placeholder="رقم الهاتف" pattern="[0-9]{11}" required>
+      <button type="submit">تأكيد البيانات</button>
+    </form>
+
+    <a href="index.html">⬅ العودة لتسجيل الدخول</a>
+  </div>
+
+  <script>
+    document.getElementById("resetForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("✅ تم إرسال رابط إعادة التعيين على بريدك ورمز تأكيد على رقم هاتفك");
+      window.location.href = "index (2).html";
+    });
+  </script>
+</body>
+</html>

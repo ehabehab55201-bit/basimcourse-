@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>إنشاء حساب جديد</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: linear-gradient(to right, #667eea, #764ba2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .signup-box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 350px;
+      text-align: center;
+    }
+
+    .signup-box h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .signup-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .signup-box button {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      cursor: pointer;
+      background: #667eea;
+      color: #fff;
+      transition: 0.3s;
+    }
+    .signup-box button:hover {
+      background: #5563c1;
+    }
+
+    .signup-box a {
+      text-decoration: none;
+      color: #667eea;
+      font-size: 13px;
+      display: block;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="signup-box">
+    <h2>إنشاء حساب جديد</h2>
+    <form id="signupForm">
+      <input type="text" placeholder="الاسم الكامل" required>
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <input type="password" placeholder="كلمة المرور" required>
+      <button type="submit">تسجيل</button>
+    </form>
+
+    <a href="login.html">⬅ لديك حساب؟ تسجيل الدخول</a>
+  </div>
+
+  <script>
+    // لما المستخدم يعمل تسجيل نوديه للصفحة الرئيسية
+    document.getElementById("signupForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      window.location.href = "index (2).html";
+    });
+  </script>
+</body>
+</html>

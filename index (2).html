@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>إبداع أكاديمي</title>
+     <style>
+     body {
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          /* خلفية متدرجة مع صورة شفافة مناسبة للتعليم */
+          background:
+               linear-gradient(135deg, #011a3300 0%, #17233300 100%),
+               url('https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&q=80');
+          background-blend-mode: lighten;
+          background-size: cover;
+          background-position: center;
+          background-attachment: fixed;
+          margin: 0;
+          padding: 0;
+          direction: rtl;
+     }
+     header {
+          background: linear-gradient(135deg, #fad961, #f78987);
+          padding: 30px 0 20px 0;
+          text-align: center;
+          color: #0c5ad800;
+     }
+
+     header h1 {
+          margin: 0 0 10px 0;
+          font-size: 2.2em;
+     }
+
+     nav ul {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+          display: inline-flex;
+          gap: 30px;
+     }
+
+     nav a {
+          color: #5b247a;
+          text-decoration: none;
+          font-weight: bold;
+          transition: color 0.2s;
+     }
+
+     nav a:hover {
+          color: #fff2cc;
+     }
+
+     main {
+          max-width: 900px;
+          margin: 30px auto;
+          background: #caf4f400;
+          padding: 30px 20px;
+          border-radius: 10px;
+          box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+     }
+
+     section {
+          margin-bottom: 50px;
+     }
+
+     section h2 {
+          color: #306399;
+          border-bottom: 2px solid #000000;
+          padding-bottom: 8px;
+          margin-bottom: 20px;
+          font-size: 1.5em;
+     }
+
+     ul {
+          list-style: none;
+          padding: 0;
+     }
+
+     li {
+          margin-bottom: 25px;
+          background: #e8eccb;
+          padding: 18px 15px;
+          border-radius: 8px;
+          box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+     }
+
+     li h3 {
+          margin: 0 0 8px 0;
+          color: #030405;
+     }
+
+     li p {
+          margin: 0 0 10px 0;
+          color: #bd0909;
+     }
+
+     li a {
+          display: inline-block;
+          background: rgba(180, 56, 108, 0.2);
+          color: #33a306;
+          padding: 8px 18px;
+          border-radius: 5px;
+          text-decoration: none;
+          font-weight: bold;
+          transition: 0.2s, color 0.2s;
+     }
+
+     li a:hover {
+          background: rgba(206, 2, 247, 0.486);
+          color: #ffd700;
+     }
+
+     footer {
+background: linear-gradient(137deg, #5a247a00, #1bc8df00);
+          color: #fcfcfc;
+          text-align: center;
+          padding: 1px 0;
+          margin-top: 40px;
+          border-radius: 0 0 10px 10px;
+          font-size: 1em;
+     }
+
+     .glow-rgb {
+          font-weight: bold;
+          background: linear-gradient( #e1fa0385);
+          background-size: 400% 100%;
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          background-clip: text;
+          animation: rgb-move 9s linear infinite; /* تم إبطاء الحركة */
+     }
+     @keyframes rgb-move {
+          0% { background-position: 0% 50%; }
+          100% { background-position: 100% 50%; }
+     }
+     /* From Uiverse.io by cssbuttons-io */
+     .course-btn {
+          margin-top: 12px;
+          display: flex;
+          justify-content: flex-start;
+     }
+     button {
+          align-items: center;
+          background-image: linear-gradient(144deg, #af40ff, #5b42f3 50%, #00ddeb);
+          border: 0;
+          border-radius: 8px;
+          box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+          box-sizing: border-box;
+          color: #2afd00;
+          display: flex;
+          font-size: 18px;
+          justify-content: center;
+          line-height: 1em;
+          max-width: 100%;
+          min-width: 140px;
+          padding: 3px;
+          text-decoration: none;
+          user-select: none;
+          -webkit-user-select: none;
+          touch-action: manipulation;
+          white-space: nowrap;
+          cursor: pointer;
+          transition: all 0.3s;
+     }
+
+     button:active,
+     button:hover {
+          outline: 0;
+     }
+
+     button span {
+          background-color: rgb(5, 6, 45);
+          padding: 16px 24px;
+          border-radius: 6px;
+          width: 100%;
+          height: 100%;
+          transition: 300ms;
+     }
+
+     button:hover span {
+          background: none;
+     }
+
+     button:active {
+          transform: scale(0.9);
+     }
+     /* From Uiverse.io by adamgiebl */
+     .nav-btn {
+          font-size: 18px;
+          display: inline-block;
+          outline: 0;
+          border: 0;
+          cursor: pointer;
+          will-change: box-shadow,transform;
+          background: radial-gradient(100% 100% at 100% 0%, #89E5FF 0%, #5468FF 100%);
+          box-shadow: 0px 0.01em 0.01em rgb(45 35 66 / 40%), 0px 0.3em 0.7em -0.01em rgb(45 35 66 / 30%), inset 0px -0.01em 0px rgb(58 65 111 / 50%);
+          padding: 0 2em;
+          border-radius: 0.3em;
+          color: #fff;
+          height: 2.6em;
+          text-shadow: 0 1px 0 rgb(0 0 0 / 40%);
+          transition: box-shadow 0.15s ease, transform 0.15s ease;
+          margin-right: 10px;
+          margin-left: 10px;
+          position: relative;
+          overflow: hidden;
+     }
+     .nav-btn img {
+          transition: transform 0.4s cubic-bezier(.4,2,.6,.8);
+          display: inline-block;
+     }
+     .nav-btn:active img,
+     .nav-btn:focus img,
+     .nav-btn:hover img {
+          animation: icon-bounce 0.7s cubic-bezier(.4,2,.6,.8);
+     }
+     @keyframes icon-bounce {
+          0%   { transform: scale(1) translateY(0);}
+          20%  { transform: scale(1.2) translateY(-6px);}
+          40%  { transform: scale(0.95) translateY(2px);}
+          60%  { transform: scale(1.1) translateY(-4px);}
+          80%  { transform: scale(1.05) translateY(1px);}
+          100% { transform: scale(1) translateY(0);}
+     }
+     </style>
+</head>
+<body>
+     <!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقع متجاوب</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+    }
+
+    header {
+      background: #2195f302;
+      color: rgb(253, 253, 253);
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: rgb(247, 245, 245);
+      font-size: 18px;
+    }
+
+    /* زر القائمة للموبايل */
+    .menu-toggle {
+      display: none;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    /* الموبايل */
+    @media (max-width: 767px) {
+      nav {
+        display: none;
+        flex-direction: column;
+        background: #0000007e;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+      }
+      nav a {
+        padding: 10px 0;
+        display: block;
+      }
+      nav.active {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">موقعي</div>
+    <span class="menu-toggle" onclick="toggleMenu()">🏠</span>
+    <nav id="menu">
+      <a href="index (2).html">الرئيسية</a>
+      <a href="about.html">عن الموقع</a>
+      <a href="services.html">الخدمات</a>
+      <a href="https://wa.me/201016737230">تواصل</a>
+    </nav>
+  </header>
+
+  <section style="padding:20px;">
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
+     <header>
+          <h1 class="glow-rgb">ابداع اكاديمي</h1>
+          <h1 class="glow-rgb"> اختار الكورس المناسب</h1>
+          <nav>
+               <ul>
+                    <li>
+                         <button class="nav-btn" onclick="location.href='#programming'" aria-label="برمجة">
+                              <img src="https://cdn-icons-png.flaticon.com/128/2721/2721297.png" alt="برمجة" style="width:22px;vertical-align:middle;margin-left:6px;">
+                              برمجة
+                         </button>
+                    </li>
+                    <li>
+                         <button class="nav-btn" onclick="location.href='#design'" aria-label="تصميم">
+                              <img src="https://cdn-icons-png.flaticon.com/128/3135/3135715.png" alt="تصميم" style="width:22px;vertical-align:middle;margin-left:6px;">
+                              تصميم
+                         </button>
+                    </li>
+                    <li>
+                         <button class="nav-btn" onclick="location.href='#languages'" aria-label="لغات">
+                              <img src="https://cdn-icons-png.flaticon.com/128/3135/3135768.png" alt="لغات" style="width:22px;vertical-align:middle;margin-left:6px;">
+                              لغات
+                         </button>
+                    </li>
+               </ul>
+          </nav>
+     </header>
+
+     <main>
+     <section id="programming">
+          <h2>كورسات البرمجة</h2>
+          <ul>
+               <li>
+                    <img src="https://cdn-icons-png.flaticon.com/128/2721/2721297.png" alt="برمجة" style="width:48px;height:48px;float:left;margin-left:15px;">
+                    <h3>مقدمة في البرمجة <span style="color:green;font-size:0.9em;">(مجاني)</span></h3>
+                    <p>تعلم أساسيات البرمجة </p>
+                    <!-- زر ابدا الكورس الجديد -->
+                    <div class="course-btn">
+                         <!-- From Uiverse.io by cssbuttons-io -->
+                         <a href="https://teracourses.com/ar/categories/programming-fundamentals" target="_blank" style="all:unset;display:inline;">
+                              <button>
+                                   <span class="text">ابدأ الكورس</span>
+                              </button>
+                         </a>
+                    </div>
+               </li>
+               <li>
+                    <img src="https://cdn-icons-png.flaticon.com/128/2721/2721304.png" alt="تطوير الويب" style="width:48px;height:48px;float:left;margin-left:15px;">
+                    <h3>تطوير الويب <span style="color:green;font-size:0.9em;">(مجاني)</span></h3>
+                    <p>تعلم HTML, CSS, JavaScript لبناء مواقع الويب.</p>
+                    <div class="course-btn">
+                         <a href="https://www.coursat.org/#google_vignette" target="_blank" style="all:unset;display:inline;">
+                              <button>
+                                   <span class="text">ابدأ الكورس</span>
+                              </button>
+                         </a>
+                    </div>
+               </li>
+          </ul>
+     </section>
+
+     <section id="design">
+          <h2>كورسات التصميم</h2>
+          <ul>
+               <li>
+                    <img src="https://cdn-icons-png.flaticon.com/128/3135/3135715.png" alt="تصميم جرافيكي" style="width:48px;height:48px;float:left;margin-left:15px;">
+                    <h3>أساسيات التصميم الجرافيكي <span style="color:green;font-size:0.9em;">(مجاني)</span></h3>
+                    <p>تعلم مبادئ التصميم وأساسيات الفوتوشوب.</p>
+                    <div class="course-btn">
+                         <a href=https://youtube.com/playlist?list=PLQA612FPiM4hz2YXR0IgZxBMBrEoo4TSe&si=JxkAUFX63b7mw0vo" target="_blank" style="all:unset;display:inline;">
+                              <button>
+                                   <span class="text">ابدأ الكورس</span>
+                              </button>
+                         </a>
+                    </div>
+               </li>
+               <li>
+                    <img src="https://cdn-icons-png.flaticon.com/128/3135/3135789.png" alt="تصميم واجهات" style="width:48px;height:48px;float:left;margin-left:15px;">
+                    <h3>تصميم واجهات المستخدم <span style="color:green;font-size:0.9em;">(مجاني)</span></h3>
+                    <p>تعلم تصميم واجهات التطبيقات والمواقع.</p>
+                    <div class="course-btn">
+                         <a href=https://youtube.com/watch?v=EHI78SvEob8&si=ja8vbei1_VQB42jf" target="_blank" style="all:unset;display:inline;">
+                              <button>
+                                   <span class="text">ابدأ الكورس</span>
+                              </button>
+                         </a>
+                    </div>
+               </li>
+          </ul>
+     </section>
+
+     <section id="languages">
+          <h2>كورسات اللغات</h2>
+          <ul>
+               <li>
+                    <img src="https://cdn-icons-png.flaticon.com/128/3135/3135768.png" alt="الإنجليزية" style="width:48px;height:48px;float:left;margin-left:15px;">
+                    <h3>اللغة الإنجليزية للمبتدئين <span style="color:green;font-size:0.9em;">(مجاني)</span></h3>
+                    <p>تعلم أساسيات اللغة الإنجليزية من الصفر.</p>
+                    <div class="course-btn">
+                         <a href="https://www.youtube.com/playlist?list=PLp22-4PivYmIFAnru_L7fnMhSV5YffLTZ" target="_blank" style="all:unset;display:inline;">
+                              <button>
+                                   <span class="text">ابدأ الكورس</span>
+                              </button>
+                         </a>
+                    </div>
+               </li>
+               <li>
+                    <img src="https://cdn-icons-png.flaticon.com/128/3135/3135773.png" alt="الفرنسية" style="width:48px;height:48px;float:left;margin-left:15px;">
+                    <h3>تعلم اللغة الفرنسية <span style="color:green;font-size:0.9em;">(مجاني)</span></h3>
+                    <p>دروس مجانية لتعلم الفرنسية بسهولة.</p>
+                    <div class="course-btn">
+                         <a href="https://www.youtube.com/watch?v=Z38iS4rKjW4" target="_blank" style="all:unset;display:inline;">
+                              <button>
+                                   <span class="text">ابدأ الكورس</span>
+                              </button>
+                         </a>
+                    </div>
+               </li>
+          </ul>
+     </section>
+</main>
+
+     <footer>
+          <p>جميع الحقوق محفوظة &copy; 2025</p>
+          <p>تم الانشاء بواسطه نيوكود New Code</p>
+          <section class="contact" style="background: transparent; box-shadow: none;">
+               <ul style="background: transparent; box-shadow: none;">
+                    <li style="background: transparent; box-shadow: none; padding: 0;">
+                         <a href="https://wa.me/201016737230">
+                              <h>📞 تواصل معنا  01152088314</h>
+                         </a>
+                    </li>
+               </ul>
+          </section>
+     </footer>
+     <script>
+     document.querySelectorAll('nav a').forEach(link => {
+          link.addEventListener('click', function(e) {
+               const targetId = this.getAttribute('href').slice(1);
+               const targetSection = document.getElementById(targetId);
+               if (targetSection) {
+                    e.preventDefault();
+                    window.scrollTo({
+                         top: targetSection.offsetTop - 20,
+                         behavior: 'smooth'
+                    });
+               }
+          });
+     });
+     </script>
+</body>
+</html>
